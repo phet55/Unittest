@@ -5,10 +5,6 @@ import org.junit.jupiter.api.Test;
 
 class TestOperation {
 
-    @BeforeEach
-    void setUp() throws Exception {
-       
-    }
 
     @Test
     void testAdd() {
